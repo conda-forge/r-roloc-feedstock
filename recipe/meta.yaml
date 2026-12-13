@@ -3,7 +3,7 @@
 
 package:
   name: r-roloc
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: e84e6c684e4382bd988fb389df1c48fce3e9960d18798efd1701b6cb544e42b8
 
 build:
-  number: 2
+  number: 3
   noarch: generic
   rpaths:
     - lib/R/lib/
